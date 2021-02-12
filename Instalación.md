@@ -10,3 +10,5 @@
 Finalizar con `comando sudo apt`
 
 [Ir a inicio](Home)
+
+[Ir a sugerencias](Sugerencias)
