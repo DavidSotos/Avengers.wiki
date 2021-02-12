@@ -3,4 +3,5 @@
 1-dfiavba
 2-òaer
 3-ñofeghe
+
 Finalizar con `comando sudo apt`
